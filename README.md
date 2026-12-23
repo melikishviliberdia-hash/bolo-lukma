@@ -29,7 +29,7 @@ HTML, CSS და JavaScript (Canvas 2D, Web Audio) ერთ `index.html`-ში
 
 ## გაშვება
 - ლოკალურად: გახსენი `index.html` ბრაუზერში.
-- Vercel: Add New, შემდეგ Project, აირჩიე ეს რეპო და დააჭირე Deploy (Framework: Other, build-ის გარეშე).
+- Vercel: რეპო დაკავშირებულია, main-ზე ყოველი commit ავტომატურად ეშვება (build-ის გარეშე).
 
 ## პროცესი (ვარიანტი D)
 1. გეგმა კოდამდე: იდეა, 7 დონის თეზისები და დრო, სტილი, საიტის სტრუქტურა.
